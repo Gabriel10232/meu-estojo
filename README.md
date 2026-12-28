@@ -1,1 +1,3 @@
-# meu-estojo
+# Meu Estojo
+
+App para organizar os materiais de arte.
