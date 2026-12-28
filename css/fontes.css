@@ -1,0 +1,24 @@
+@font-face {
+  font-family: 'Young Serif';
+  font-weight: 400;
+  src: url('../fontes/young-serif.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Kalam';
+  font-weight: 700;
+  src: url('../fontes/kalam-bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Karla';
+  font-weight: 400;
+  src: url('../fontes/karla.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Karla';
+  font-weight: 700;
+  src: url('../fontes/karla-bold.woff2') format('woff2');
+}
+
