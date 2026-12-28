@@ -4,7 +4,8 @@ App para organizar materiais de arte: o que você tem, a marca, o tipo, a quanti
 
 **Abrir:** https://gabriel10232.github.io/meu-estojo/
 
-No Android, abra o link no Chrome e escolha "Instalar app" ou "Adicionar à tela inicial".
+- **Android:** [baixe o APK](https://gabriel10232.github.io/meu-estojo/MeuEstojo.apk) e permita a instalação quando o celular pedir.
+- **iPhone:** abra o link no Safari, toque em compartilhar e em "Adicionar à Tela de Início".
 
 ## O que faz
 
@@ -28,6 +29,10 @@ HTML, CSS e JavaScript puro, sem bibliotecas e sem etapa de build.
 | `js/barra.js` | Barra de navegação líquida |
 | `js/abertura.js` | Animação do leque e do lápis |
 | `sw.js`, `manifest.webmanifest` | Instalação e uso offline |
+| `android/` | Código do APK (mostra as mesmas páginas, dentro do app) |
+| `MeuEstojo.apk` | APK pronto para instalar |
+
+Para gerar o APK de novo, aumente o `versionCode` em `android/AndroidManifest.xml` e rode `android/montar.sh`, sempre com a mesma chave de assinatura. A chave não fica no repositório.
 
 ## Rodar no computador
 
